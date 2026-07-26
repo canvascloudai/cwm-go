@@ -24,5 +24,5 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - All blocking `WaitFor*` methods accept `time.Duration` for `pollInterval` and `timeout`; pass `0` to use defaults (2 s / 5 min)
 - Zero external dependencies — only Go standard library (`net/http`, `encoding/json`, `context`, `time`)
 
-[Unreleased]: https://github.com/cloudworldmodel/cwm-go/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/cloudworldmodel/cwm-go/releases/tag/v0.1.0
+[Unreleased]: https://github.com/canvascloudai/cwm-go/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/canvascloudai/cwm-go/releases/tag/v0.1.0

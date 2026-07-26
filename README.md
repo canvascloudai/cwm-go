@@ -5,7 +5,7 @@ Zero-dependency Go client for the [Cloud World Model](https://www.cloudworldmode
 ## Installation
 
 ```bash
-go get github.com/cloudworldmodel/cwm-go
+go get github.com/canvascloudai/cwm-go
 ```
 
 > **Self-hosted / Replit:** Point `baseURL` at your own deployment
@@ -21,7 +21,7 @@ import (
         "fmt"
         "log"
 
-        "github.com/cloudworldmodel/cwm-go/cwm"
+        "github.com/canvascloudai/cwm-go/cwm"
 )
 
 func main() {
@@ -69,7 +69,7 @@ import (
         "fmt"
         "log"
 
-        "github.com/cloudworldmodel/cwm-go/cwm"
+        "github.com/canvascloudai/cwm-go/cwm"
 )
 
 func main() {
@@ -192,7 +192,7 @@ Valid values for `RlAction.Type`: `adjust_threshold`, `scale_out`, `scale_in`, `
 
 ## Publishing the module
 
-The `go get` command above resolves once `github.com/cloudworldmodel/cwm-go` is live.
+The `go get` command above resolves once `github.com/canvascloudai/cwm-go` is live.
 To create the repo, push the code, and tag `v0.1.0` in one step:
 
 ```bash
@@ -201,8 +201,8 @@ GITHUB_TOKEN=ghp_... bash scripts/publish-go-sdk.sh
 ```
 
 The script (at `scripts/publish-go-sdk.sh` in the main repo):
-1. Creates `cloudworldmodel/cwm-go` via the GitHub REST API
+1. Creates `canvascloudai/cwm-go` via the GitHub REST API
 2. Initialises a clean git repo from `sdk/go/`
 3. Pushes `main` + the `v0.1.0` tag
 4. Waits for `proxy.golang.org` to index the module
-5. Verifies `go get github.com/cloudworldmodel/cwm-go@v0.1.0` in a temp module
+5. Verifies `go get github.com/canvascloudai/cwm-go@v0.1.0` in a temp module
